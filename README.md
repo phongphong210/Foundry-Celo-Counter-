@@ -1,66 +1,79 @@
-## Foundry
+🧮 Foundry-Celo-Counter
+👤 Who am I
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+Name: Hoang Ha Phong, Pham The Minh
 
-Foundry consists of:
+Role: Blockchain Developer
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+Interest: Smart Contracts, DeFi, and dApp development
 
-## Documentation
+Focus: Building decentralized tools with real-world use
 
-https://book.getfoundry.sh/
+Language: Solidity, JavaScript
 
-## Usage
+Frameworks: Foundry, Hardhat, React
 
-### Build
+Blockchain: Celo
 
-```shell
-$ forge build
-```
+📘 Project Details
 
-### Test
+Foundry-Celo-Counter is a simple blockchain-based counter built using Foundry and deployed on the Celo blockchain.
+The project demonstrates how to develop, test, and deploy smart contracts efficiently using Foundry’s high-performance framework.
+It includes a Counter contract with functions to increment, set, and read the counter value, designed to help developers understand the fundamentals of Solidity and Celo integration.
 
-```shell
-$ forge test
-```
+🌍 Vision
 
-### Format
+Our vision is to make blockchain development faster, simpler, and more accessible to everyone — especially those building on the Celo ecosystem.
+Foundry-Celo-Counter serves as a foundation for learning decentralized applications, encouraging developers to explore smart contracts that can scale and impact financial inclusion worldwide.
+By combining simplicity with open-source collaboration, we aim to inspire more creators to build useful, transparent blockchain tools.
 
-```shell
-$ forge fmt
-```
+🧠 Development Plan
 
-### Gas Snapshots
+Design the Smart Contract — Create Counter.sol with functions increment, setNumber, and getNumber.
 
-```shell
-$ forge snapshot
-```
+Write Unit Tests — Implement test cases in Counter.t.sol using Foundry’s Forge framework.
 
-### Anvil
+Local Compilation — Compile the contract with forge build to ensure it compiles cleanly.
 
-```shell
-$ anvil
-```
+Run Tests — Execute forge test to verify logic correctness and gas efficiency.
 
-### Deploy
+Deploy to Celo Testnet — Use forge script with your Celo RPC URL and private key for on-chain deployment.
 
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
+Push to GitHub — Upload project files and documentation for open-source collaboration.
 
-### Cast
+💬 Personal Story
 
-```shell
-$ cast <subcommand>
-```
+I started learning blockchain to understand how decentralized systems can empower people.
+Foundry-Celo-Counter was my first step into building real smart contracts on Celo — combining speed, simplicity, and accessibility.
+This project represents my journey of turning curiosity into creation, one smart contract at a time.
 
-### Help
+⚙️ Installation
+Prerequisites
 
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+Foundry
+ installed
+
+Node.js
+ (optional, for future frontend integration)
+
+A Celo wallet private key
+
+Celo RPC URL (e.g., from Celo Alchemy
+)
+
+Steps
+# 1. Clone the repository
+git clone https://github.com/your-username/Foundry-Celo-Counter.git
+cd Foundry-Celo-Counter
+
+# 2. Install dependencies
+forge install
+
+# 3. Build the project
+forge build
+
+# 4. Run tests
+forge test
+
+# 5. Deploy (replace with your credentials)
+forge script script/Counter.s.sol --rpc-url $CELO_RPC_URL --private-key $PRIVATE_KEY --broadcast
